@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.env
+venv/
+.venv/
+
+# Uploads - never commit user data
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Node
+node_modules/
+dist/
+.DS_Store
+
+# Secrets - never commit
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
